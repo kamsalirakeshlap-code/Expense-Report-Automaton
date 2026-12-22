@@ -1,0 +1,35 @@
+EXPENSE REPORT SUMMARY
+======================
+Valid expense records: 48
+Skipped rows (missing, invalid, or negative amount): 2
+
+TOTAL SPENDING BY MONTH
+-----------------------
+January 2025: $588.48
+February 2025: $602.79
+March 2025: $552.44
+
+TOTAL SPENDING BY CATEGORY
+---------------------------
+Travel: $554.25
+Training: $308.00
+Office Supplies: $275.39
+Meals: $178.60
+Transportation: $174.95
+Utilities: $156.05
+Software: $96.47
+
+THREE LARGEST EXPENSES BY MONTH
+--------------------------------
+January 2025:
+  2025-01-17 | Travel | $128.00 | Regional train ticket
+  2025-01-30 | Training | $89.00 | Online spreadsheet workshop
+  2025-01-27 | Office Supplies | $67.50 | Ergonomic keyboard
+February 2025:
+  2025-02-21 | Travel | $155.00 | Hotel for one work night
+  2025-02-06 | Travel | $72.40 | Intercity bus for site visit
+  2025-02-28 | Training | $60.00 | Data visualization course
+March 2025:
+  2025-03-20 | Travel | $112.50 | Two-day rail pass
+  2025-03-16 | Training | $79.00 | Introductory SQL class
+  2025-03-10 | Utilities | $52.10 | Internet and phone share

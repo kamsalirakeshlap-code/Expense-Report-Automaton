@@ -1,0 +1,51 @@
+date,category,amount,note
+2025-01-03,Transportation,28.50,Metro pass reload
+2025-01-04,Meals,14.25,Lunch near office
+2025-01-05,Office Supplies,32.80,Notebook and pens
+2025-01-07,Software,18.00,Design app subscription
+2025-01-08,Travel,46.75,Train to client meeting
+2025-01-09,Meals,9.60,Coffee and breakfast
+2025-01-10,Utilities,54.20,Shared internet bill
+2025-01-12,Transportation,16.40,Rideshare after late meeting
+2025-01-14,Office Supplies,21.99,Printer paper
+2025-01-15,Meals,22.30,Team lunch
+2025-01-17,Travel,128.00,Regional train ticket
+2025-01-19,Software,12.99,Cloud storage plan
+2025-01-21,Transportation,8.75,Bus fare
+2025-01-24,Meals,17.45,Dinner during project work
+2025-01-27,Office Supplies,67.50,Ergonomic keyboard
+2025-01-30,Training,89.00,Online spreadsheet workshop
+2025-02-02,Meals,11.80,Breakfast before workshop
+2025-02-03,Transportation,31.25,Monthly transit card
+2025-02-05,Office Supplies,15.60,Sticky notes and folders
+2025-02-06,Travel,72.40,Intercity bus for site visit
+2025-02-08,Software,24.00,Project planning subscription
+2025-02-10,Meals,19.90,Client meeting lunch
+2025-02-11,Utilities,49.75,Mobile data share
+2025-02-13,Transportation,13.20,Taxi between offices
+2025-02-15,Training,45.00,Presentation skills course
+2025-02-17,Meals,8.50,Coffee during review
+2025-02-19,Office Supplies,38.25,USB drive and adapters
+2025-02-21,Travel,155.00,Hotel for one work night
+2025-02-23,Software,9.99,PDF editor monthly plan
+2025-02-26,Meals,26.40,Team project dinner
+2025-02-27,Transportation,21.75,Airport shuttle
+2025-02-28,Training,60.00,Data visualization course
+2025-03-01,Transportation,29.00,Transit card top-up
+2025-03-03,Meals,13.40,Lunch during sprint planning
+2025-03-05,Office Supplies,44.80,Desk lamp
+2025-03-06,Software,16.50,Diagramming subscription
+2025-03-08,Travel,39.60,Train to partner office
+2025-03-10,Utilities,52.10,Internet and phone share
+2025-03-12,Meals,10.25,Coffee and sandwich
+2025-03-14,Transportation,18.90,Rideshare to station
+2025-03-16,Training,79.00,Introductory SQL class
+2025-03-18,Office Supplies,23.45,Replacement mouse
+2025-03-20,Travel,112.50,Two-day rail pass
+2025-03-22,Meals,24.75,Project milestone lunch
+2025-03-24,Software,14.99,Cloud backup subscription
+2025-03-26,Transportation,7.20,Local bus fare
+2025-03-28,Office Supplies,31.00,Cables and notebook
+2025-03-30,Training,35.00,Technical writing webinar
+2025-02-25,Meals,,Amount intentionally left blank to demonstrate row skipping
+2025-03-27,Travel,-42.00,Negative amount intentionally skipped
